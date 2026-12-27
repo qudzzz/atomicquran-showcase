@@ -50,3 +50,7 @@ This repository is a public product showcase and portfolio. The application code
 - Informasi lisensi aplikasi dan konten pihak ketiga tidak diubah oleh repository portofolio ini; lihat [catatan hak cipta](COPYRIGHT.md).
 
 Untuk laporan keamanan, baca [SECURITY.md](SECURITY.md).
+
+## Product case study
+
+[Read the product case study](CASE-STUDY.md) — purpose, learning experience, creator role and engineering approach.
